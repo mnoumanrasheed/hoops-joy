@@ -1,0 +1,139 @@
+/* forms, cards, tables (shared with admin and bill) */
+.grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 22px;
+}
+.cards-3 {
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+}
+.card {
+  border: 1px solid var(--line);
+  border-radius: 20px;
+  overflow: hidden;
+  background: #fff;
+  box-shadow: 0 10px 34px -22px rgba(52, 17, 43, 0.35);
+}
+.card-body {
+  padding: 22px;
+}
+.card h3 {
+  margin: 0 0 8px;
+}
+.form {
+  display: grid;
+  gap: 18px;
+  max-width: 680px;
+}
+.form-row {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 16px;
+}
+label {
+  display: grid;
+  gap: 7px;
+  font-weight: 600;
+}
+input,
+select,
+textarea {
+  font: inherit;
+  font-weight: 400;
+  width: 100%;
+  min-height: 48px;
+  padding: 12px 14px;
+  border: 1px solid #d5c3d1;
+  border-radius: 12px;
+  background: #fff;
+  color: var(--plum);
+  transition:
+    border-color 0.2s,
+    box-shadow 0.2s;
+}
+input:focus,
+select:focus,
+textarea:focus {
+  border-color: var(--pink);
+  box-shadow: 0 0 0 3px rgba(194, 24, 91, 0.14);
+  outline: 0;
+}
+input[type='checkbox'] {
+  width: 20px;
+  min-height: 20px;
+  accent-color: var(--pink);
+}
+label.check {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 8px;
+  font-weight: 400;
+}
+label.check a {
+  color: var(--pink);
+  text-decoration: underline;
+}
+.notice {
+  padding: 20px;
+  border-radius: 16px;
+  background: var(--pale);
+  border: 1px solid var(--lilac);
+}
+.error {
+  color: #a20e3b;
+}
+.error:empty {
+  margin: 0;
+}
+.table {
+  width: 100%;
+  border-collapse: collapse;
+}
+.table th,
+.table td {
+  text-align: left;
+  padding: 12px;
+  border-bottom: 1px solid var(--line);
+  vertical-align: top;
+}
+.admin-layout {
+  display: grid;
+  grid-template-columns: 220px 1fr;
+  min-height: 100vh;
+}
+.admin-side {
+  background: var(--plum);
+  color: #fff;
+  padding: 22px;
+}
+.admin-side a {
+  display: block;
+  padding: 9px;
+}
+.admin-main {
+  padding: 30px;
+  min-width: 0;
+}
+.bill {
+  max-width: 850px;
+  margin: 35px auto;
+  padding: 40px;
+  background: #fff;
+  border: 1px solid var(--line);
+  border-radius: 20px;
+  box-shadow: var(--shadow);
+}
+.bill-head {
+  display: flex;
+  justify-content: space-between;
+  gap: 20px;
+}
+.bill-total {
+  margin-left: auto;
+  max-width: 330px;
+}
+[dir='rtl'] {
+  font-family: var(--font-urdu), var(--font-arabic), serif;
+  line-height: 2.3;
+}

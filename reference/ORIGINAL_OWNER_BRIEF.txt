@@ -1,0 +1,505 @@
+Hoops & Joy website brief
+Dec 19, 2026 · @Someone
+1. What to build
+Build an online shop at hoopsnjoy.com for Hoops & Joy Embroidery, a handmade embroidery business in Pakistan that now takes its orders through Instagram messages (@hoopsnjoy). Customers must be able to buy ready designs, personalise them with names and dates, and request fully custom pieces.
+• Products: embroidered hoops, tote bags, embroidered clothing, gift boxes and baskets.
+• Customers: people buying gifts for weddings, engagements, new babies, birthdays, Eid, Mother’s Day and new homes.
+• Main goal: replace back-and-forth messages with a clear order form and an automatic bill, then confirm each order on WhatsApp.
+• Language and currency: English site, prices in Pakistani rupees (Rs). Urdu and Arabic must display correctly wherever they appear, because customers order hoops in both.
+• Most visitors will arrive from Instagram on a phone, so design the mobile version first.
+How to read this document. Text in tables and quoted blocks is final website text: copy it as written. Anything in [SQUARE BRACKETS] is a detail the owner must supply. No page may go live with a bracket still on it.
+2. Owner: confirm these before work starts
+The website text uses the suggested answers below. They are suggestions, not existing Hoops & Joy policy. Write the real answer in the last column, and the developer changes the matching text.
+Decision	Suggested answer used in this brief	Owner’s answer
+Delivery area	Sent from Wah Cantt and Islamabad to all Pakistan; no international orders at launch	
+Delivery charge	Flat Rs [DELIVERY FEE]; free above Rs [FREE DELIVERY AMOUNT]	
+Making time, personalised hoops and totes	7 to 10 working days	
+Making time, clothing and large custom orders	15 to 20 working days	
+Courier time after dispatch	2 to 5 working days	
+Payment for ready-made items	Easypaisa or Meezan Bank transfer, in full	
+Payment for personalised and custom items	50% advance, the rest before dispatch. Bill prices held for 7 days	
+Design preview before stitching	Yes, with one free round of changes	
+Returns	Ready-made: within 7 days, unused. Personalised: only if damaged or wrong	
+Hoop sizes offered	Small 6 inch, medium 8 inch, large 10 inch	
+What “DIY Order” on Instagram means	Left off the site until explained: a stitch-it-yourself kit, or a custom order?	
+Jewellery and calligraphy canvases (older posts)	Left off at launch	
+Details to supply
+[ ] WhatsApp number for orders: [WHATSAPP NUMBER]
+[ ] Email address: [EMAIL], ideally hello@hoopsnjoy.com
+[ ] Pickup addresses in Wah Cantt and Islamabad for the courier, kept off the website: [ADDRESSES]
+[ ] Owner’s name and a photo of her working, for the About page: [OWNER NAME]
+[ ] Price for every product in section 6
+[ ] Logo as an original file (SVG, AI, PDF or large PNG), not a screenshot
+[ ] Original product photos, at least 3 per product
+[ ] Check the Easypaisa and Meezan Bank details in section 7.4, digit by digit
+[ ] Login for the domain and its hosting. A “Page coming soon” page is already live at hoopsnjoy.com, so an account exists
+3. Brand and visual design
+The site should feel like the logo: soft lilac, handwritten, stitched by hand. It should also feel festive and premium, like opening a beautifully wrapped gift. Match the clickable demo, “Hoops & Joy shop demo”, for layout, colour and movement; where it differs from this document on looks, follow the demo.
+Use	Colour	Code
+Brand lilac (from the logo): banners, category tiles	Lilac	#EFCAFE
+Page background	White	#FFFFFF
+Alternate section background	Pale lilac	#FBF4FE
+Headings and body text	Deep plum	#34112B
+Main buttons, sale price, links	Thread magenta	#C2185B
+“In stock” and success messages	Leaf green	#4F7A5B
+Use	Font (free on Google Fonts)
+Headings	Gloock
+Body text, menus, buttons	Figtree, 16 px or larger
+Urdu text	Noto Nastaliq Urdu, right to left, line height 2 or more
+Arabic text	Amiri, right to left
+• Logo: the round lilac badge with needle and thread. Use it in the header, footer, browser icon and emails. The older cream logo with roses is retired.
+• Signature detail: show category images and the homepage main photo in circles with a thin dashed “running stitch” border, echoing the logo. Use it only there.
+• Buttons: magenta background, white text, slightly rounded corners, at least 44 px high on phones.
+• Product photos: square, at least 1,200 × 1,200 px. Order: front view, close-up of stitches, in a hand or on a wall for size, back or packaging.
+• Photo backgrounds: the garden and plain-wall shots on Instagram suit the brand. Avoid pictures with text or watermarks on them.
+• Movement: the homepage hoop stitches itself when the occasion changes, the gift box opens, the cart slides in, and confetti falls when a bill is made. Switch movement off for visitors whose device asks for less motion. No pop-ups on arrival and no sound.
+Do not use customers’ personal photos, children’s faces or birth details without written permission from the customer. This covers photo hoops, baby hoops and the “little customers” pictures.
+4. Site map and navigation
+Every page is listed here with its address. Shop, Occasions, Custom Order, About and Contact form the main menu.
+Page	Address	In main menu
+Home	/	Logo links here
+Shop all	/shop	Yes, opens the category list
+Embroidered Hoops	/shop/hoops	Under Shop
+Tote Bags	/shop/tote-bags	Under Shop
+Embroidered Clothing	/shop/clothing	Under Shop
+Gift Boxes & Baskets	/shop/gift-boxes	Under Shop
+Shop by occasion	/occasion/name, one page for each of the 12 occasions in section 5.3	Yes, opens the occasion list
+Product page	/product/product-name	No
+Custom Order	/custom-order	Yes, highlighted
+Reviews	/reviews	Footer
+About	/about	Yes
+Exhibitions	/exhibitions	Footer
+FAQ	/faq	Footer
+Contact	/contact	Yes
+Cart and bill	/cart, /bill/private-code	Cart icon
+Track order	/track-order	Footer
+Delivery, Returns, Privacy, Terms	/delivery, /returns, /privacy, /terms	Footer
+Page not found	any wrong address	No
+Header, on every page: announcement bar, logo, menu, search icon, cart icon with item count. On phones the menu folds behind a menu button. The header stays visible while scrolling.
+WhatsApp button: fixed at the bottom right of every page except the cart and bill. It opens a chat with this message already typed: “Assalam o Alaikum! I have a question about Hoops & Joy.” On a product page it adds the product name.
+Text used on every page
+Place	Text
+Announcement bar	Handmade to order in Pakistan. Please allow 7 to 10 working days for personalised pieces.
+Menu	Shop · Occasions · Custom Order · About · Contact
+Search box	Search hoops, totes, gifts…
+Footer, brand line	Sewing Happiness, Delivering with Love
+Footer, column 1: Shop	Embroidered Hoops · Tote Bags · Embroidered Clothing · Gift Boxes & Baskets · Custom Order
+Footer, column 2: Help	FAQ · Track Your Order · Delivery · Returns & Exchanges · Contact
+Footer, column 3: Hoops & Joy	About · Reviews · Exhibitions · Instagram
+Footer, newsletter heading	Be first to see new designs
+Footer, newsletter text	New collections and Eid order deadlines, by email. Unsubscribe any time.
+Footer, newsletter button	Sign up
+Footer, bottom line	© 2026 Hoops & Joy Embroidery. All rights reserved. · Privacy · Terms
+5. Page text
+Each page below gives its sections in order, top to bottom, with the final words for each.
+5.1 Home
+[widget]
+This sketch is the basic order only. The clickable demo adds four features to build: a hoop that shows any name typed into it, a gift finder by person and budget, gift wrap with a note, and a gifting calendar that counts down to each season.
+Section	Text
+Main heading	Give them a gift with their name in it
+Main text	Hand-embroidered hoops, tote bags, clothing and gift boxes, made to order for the people you love.
+Main buttons	Shop the collection · Design your own
+Main photo	A couple’s name hoop held in hand, showing the pearl border
+Promise 1	Made by hand. Every stitch, no machine embroidery.
+Promise 2	Personalised for you. Names, dates, colours and verses.
+Promise 3	Delivered across Pakistan. Packed safely, ready to gift.
+Category heading	Shop by category
+Category tiles	Embroidered Hoops · Tote Bags · Embroidered Clothing · Gift Boxes & Baskets
+Product heading	Favourites to personalise
+Product text	Pick a design, then add the name and date.
+Product link	See all products
+Custom heading	Have something else in mind?
+Custom text	Send us a photo, a verse or a rough idea. We will reply with a price before you pay anything.
+Custom steps	1. Tell us your idea · 2. Get a price · 3. Approve the design · 4. We stitch and send it
+Custom button	Start a custom order
+Occasion heading	What are you celebrating?
+Occasion tiles	Ramadan · Eid · Wedding · Anniversary · Birthday · New Baby · Mother’s Day · Graduation · New Home · Hajj & Umrah · Thank You · Christmas (always last)
+Review heading	Kind words from customers
+Instagram heading	Fresh off the hoop
+Instagram text	See new work first on Instagram.
+Instagram button	Follow @hoopsnjoy
+Owner to confirm: “no machine embroidery” must be true for every product, kurtas included. If not, use “Made by hand, with care in every piece.”
+5.2 Category pages
+Each page shows a heading, its introduction, filters, then a product grid: 2 across on phones, 4 on desktop. Filters: occasion, price, size, colour, and “Can be personalised”. Sort: Featured, Newest, Price low to high, Price high to low.
+Page	Heading	Introduction
+Shop all	Shop everything	Hoops, totes, clothing and gift boxes, all embroidered by hand.
+Hoops	Embroidered Hoops	Wall hoops for weddings, babies, homes and faith. Most can carry the names and dates you choose.
+Tote Bags	Hand-Embroidered Tote Bags	Everyday canvas bags with flowers, cacti, hearts and line art. Roomy, reusable and one of a kind.
+Clothing	Embroidered Clothing	Threaded with tradition, worn with pride. Kurtas and children’s outfits, embroidered to your order.
+Gift Boxes	Gift Boxes & Baskets	A personalised hoop with treats and small gifts, packed and ready to hand over.
+Product card part	Text
+Labels on the photo	New · Personalise it · Made to order · Sold out
+Price with options	From Rs [PRICE]
+Button	View product
+No results after filtering	Nothing matches those filters yet. Clear a filter, or tell us what you are looking for and we will make it.
+No-results buttons	Clear filters · Start a custom order
+5.3 Occasion pages
+Page	Heading	Introduction
+Wedding	Wedding & Nikah Gifts	Couple hoops with names, dates and a verse, for nikah, engagement, waada and anniversaries.
+New baby	New Baby Gifts	Name hoops and birth-detail hoops that record the date, time, weight and length.
+Birthday	Birthday Gifts	A hoop, tote or gift box with their name on it.
+Eid	Eid Gifts	Eidi baskets, gift boxes and embroidered hoops for children and grown-ups. Order early, as making slots fill up before Eid.
+Mother’s Day	Mother’s Day Gifts	For Mama, Ammi and Nano: floral hoops, totes and gift boxes she will keep.
+New home	New Home Gifts	Home Sweet Home, میرا گھر and welcome hoops for the first wall they decorate.
+Page	Heading	Introduction
+Christmas	Christmas Gifts	Name hoops in red, gold and evergreen, with small gifts for family, friends and colleagues.
+Ramadan	Ramadan Gifts	Gift boxes with dates and prayer cards, and hoops with verses and greetings for the month.
+Anniversary	Anniversary and Love Gifts	Two names and the date that matters, for anniversaries and Valentine’s Day.
+Graduation	Graduation Gifts	Their name with its new title, for doctors, engineers and every proud graduate.
+Hajj & Umrah	Hajj and Umrah Gifts	Kaaba hoops, verses and welcome-home greetings for someone back from the journey.
+Thank you	Thank You and Just Because	Small stitched gifts for teachers, friends and anyone who deserves one.
+Seasonal look. The homepage opens on Ramadan, in midnight blue with lanterns. Each occasion tab changes the colours and decorations, and Christmas, in red with falling snow, is always the last tab. The owner can choose the opening occasion in the shop admin.
+Gifting calendar. Show a card for each coming date with the days left and the last day to order a personalised gift, set at 3 weeks before. After that day, show: “Too late for names. Ask us about ready-made gifts.” The owner must be able to edit every date, because Ramadan, Eid and Hajj depend on the moon.
+Occasion	Date	Last day for personalised orders
+Christmas	25 December 2026	Passed
+Ramadan	Around 9 February 2027	19 January 2027
+Valentine’s Day	14 February 2027	24 January 2027
+Eid ul-Fitr	Around 10 March 2027	17 February 2027
+Mother’s Day	9 May 2027	18 April 2027
+Eid al-Adha and Hajj	Around 17 May 2027	26 April 2027
+5.4 Product page
+Layout: photo gallery on the left, details on the right; stacked on phones. The “Add to cart” button stays visible at the bottom of the phone screen.
+Part	Text
+Personalise heading	Make it yours
+Spelling note	Please check the spelling. We stitch it exactly as you type it.
+Photo comparison note	Each piece is made by hand, so yours may differ slightly from the photo.
+Price note	Price updates as you choose options.
+Main button	Add to cart
+Second button	Ask on WhatsApp
+Making time	Made to order in 7 to 10 working days, then 2 to 5 days for delivery.
+Deadline prompt	Need it by a certain date? Message us before ordering.
+Tabs	Description · Size & materials · Care · Delivery & returns
+Related products	You may also like
+Sold out button	Email me when it is back
+Care text for hoops: Hang away from direct sunlight and damp. Dust lightly with a soft dry brush. Do not wash or iron.
+Care text for totes and clothing: Hand wash inside out in cold water with mild soap. Do not bleach, wring or tumble dry. Dry in shade. Iron on the reverse side, never directly on the stitches.
+5.5 Reviews
+Heading: Kind words from customers
+Introduction: Real messages from people who ordered from us.
+Use only genuine reviews. One suitable comment is visible in the Instagram “Client Review” highlight:
+“Amazing work. She is so talented”
+@lifewithhwife, on Instagram
+• Ask each customer before showing their name, handle or photo.
+• The owner should add at least 5 more from the same highlight and from messages.
+• After launch, only customers with a delivered order can post a review, and the owner approves it first.
+• Button: Leave a review
+• Empty product review text: No reviews yet. Bought this? Tell us how it turned out.
+5.6 About
+Heading: The hands behind the hoops
+Hoops & Joy began with a needle, a hoop and a love of making things for other people. I am [OWNER NAME], and I embroider each piece by hand. Every order leaves from Wah Cantt or Islamabad.
+Most of what I make carries a name: a bride and groom, a newborn, a mother, a best friend. You send me the names, the date and the colours you like. I sketch the design on fabric, choose the threads and stitch it by hand.
+You will find hoops here, along with tote bags, embroidered clothing and gift boxes. If you cannot see what you want, ask. Many of my favourite pieces began as a customer’s idea.
+Sewing happiness, delivering with love.
+Button: Start a custom order
+Owner to check: the first paragraph is a draft. Replace it with the true story of how and when the business started.
+5.7 Exhibitions
+Heading: Meet us in person
+Introduction: We bring our hoops, totes and gifts to exhibitions and university festivals. Come and see the stitching up close.
+Past events: Entrepreneurship Festival, Fatima Jinnah University. [ADD OTHER EVENTS AND YEARS]
+No upcoming event: No dates booked right now. Follow @hoopsnjoy for the next one.
+Invitation: Organising an event? We would love to hear about it. Button: Invite us
+5.8 FAQ
+Heading: Questions, answered
+Question	Answer
+How do I order a personalised piece?	Choose a product, type the name, date or message, pick your colours and add it to your cart. The site makes your bill, and you send it to us on WhatsApp to confirm. For something new, use the Custom Order page.
+How long will my order take?	Personalised hoops and totes take 7 to 10 working days to make. Clothing and large custom pieces take 15 to 20. Delivery adds 2 to 5 working days.
+I need it sooner. Can you help?	Sometimes. Message us on WhatsApp with your date before you order and we will tell you honestly.
+Can you embroider Urdu or Arabic?	Yes. Type or paste the text in the order form. We ask you to approve the spelling before we stitch.
+Can you put a photo on a hoop?	Yes. Upload a clear, high-quality photo when you order. Use a photo you have permission to share.
+Will I see the design first?	For personalised and custom pieces, yes. We send a preview and include one free round of changes.
+Can I choose my own colours?	Yes. Pick from the listed colours or describe what you want in the notes.
+How can I pay?	By Easypaisa or Meezan Bank transfer. The account details are on your bill. Pay once we confirm your order on WhatsApp, then send us the receipt.
+Why do you ask for an advance?	A piece with your name on it cannot be sold to anyone else. The 50% advance covers materials and the first hours of work.
+Do you deliver outside Pakistan?	Not yet. Message us and we will let you know when we do.
+Can I change or cancel my order?	Yes, until we start stitching. Message us with your order number as soon as you can.
+Can you include a gift note?	Yes. Tick “This is a gift” in the cart and write your message. We leave the price out of the parcel.
+Do you take bulk orders?	Yes, for bridal showers, favours and company gifts. Send the quantity and date through the Custom Order page.
+5.9 Contact
+Part	Text
+Heading	Say hello
+Introduction	Questions about an order, a design or a date? WhatsApp is the quickest way to reach us.
+WhatsApp	Chat on WhatsApp: [WHATSAPP NUMBER]
+Email	[EMAIL]
+Instagram	@hoopsnjoy
+Hours	Monday to Saturday, [OPENING HOURS]
+Form fields	Your name · Email or phone · Order number (if you have one) · Message
+Button	Send message
+Sent message	Thank you. We have your message and will reply within 1 working day.
+6. Products to launch with
+Start with these 25 products, all based on designs already posted on Instagram. The owner fills in the price and removes anything no longer offered. Product names are suggestions.
+ 
+These pictures are cut from a screen recording, for reference only. Use the owner’s original photos on the website.
+Embroidered hoops
+Code	Product	Description on the site	Price (Rs)
+H01	Floral Couple Name Hoop	Two names and a date, framed with hand-stitched roses and leaves and finished with a pearl border.	
+H02	Bride & Groom Calendar Hoop	The couple in silhouette, a fabric skirt on the bride, and a calendar with a heart on your day.	
+H03	“Created in Pairs” Nikah Hoop	The verse “And We created you in pairs” (Quran 78:8) with both names and the nikah date.	
+H04	Baby Birth Details Hoop	Name, date, time, weight and length, with a balloon, car or animal design.	
+H05	Baby Name Hoop	One name with a rainbow, giraffe, elephant, sailing boat or space design.	
+H06	Baby Footprints Hoop	Two tiny feet made of stitched flowers, with the baby’s name and birth date.	
+H07	Butterfly Garden Name Hoop	A name above a row of wildflowers, with a butterfly overhead.	
+H08	Initial Hoop	A single letter wound with flowers. Small, simple and good for a shelf or desk.	
+H09	Home Sweet Home Hoop	The classic words inside a floral house outline, with a crochet-style edge.	
+H10	میرا گھر (Mera Ghar) Hoop	Urdu lettering in a ring of bright flowers. Can also read آپی کا گھر or a name you choose.	
+H11	Tawakkul Hoop	توکل in Arabic, with "Trust and reliance in Allah's plan" below.	
+H12	Hajj Mubarak Hoop	The Kaaba in black and gold thread, or a floral design with Urdu lettering.	
+H13	Best Mom Hoop	“Best Mom Ever” or “Best Mama” with flowers in the colours you pick.	
+H14	Photo Memory Hoop	Your photo set in the fabric, with stitched flowers around it and a short message.	
+H15	Doctor’s Hoop	A stethoscope and flowers with the doctor’s name. A thoughtful graduation gift.	
+H16	Sisters & Friends Hoop	Figures in fabric dresses, with a name above each one.	
+Tote bags
+Code	Product	Description on the site	Price (Rs)
+T01	Wildflower Tote	Small flowers scattered over cream or black canvas.	
+T02	Cactus Tote	Green cacti with pink blooms on cream canvas.	
+T03	Monstera Leaf Tote	Two large leaves in green outline stitch.	
+T04	“I Need Some Space” Tote	Planets and stars in white thread on black canvas.	
+T05	Mama Tote	A mother and child’s hands in fine line stitch. Add the year she became Mama.	
+Clothing and gift boxes
+Code	Product	Description on the site	Price (Rs)
+C01	Embroidered Kurta	White embroidery at the neckline, cuffs and hem. Shown in green, purple and deep red. Made to your size.	
+G01	New Baby Gift Box	A name hoop with soft baby items, in a ready-to-gift box.	
+G02	For Her Gift Box	A floral or name hoop with self-care treats, packed in her favourite colours.	
+G03	Eidi Basket	A basket of treats and small gifts for children and teens, with an Eid card.	
+Seasonal products
+The first six are on Instagram already. The last five are new design ideas, so the owner must approve and stitch a sample of each before it goes on sale.
+Code	Product	Status	Price (Rs)
+S01	Sweet Home Hoop, red border	On Instagram	
+S02	Ramadan Gift Box	On Instagram	
+S03	“With Hardship Comes Ease” Hoop	On Instagram	
+S04	Eid al-Adha Sheep Hoop	On Instagram	
+S05	Anniversary Names Hoop	On Instagram	
+S06	Embroidered Bookmarks	On Instagram	
+S07	Christmas Name Hoop	New idea	
+S08	Ramadan Mubarak Hoop	New idea	
+S09	Birthday Name Hoop	New idea	
+S10	Graduation Hoop	New idea	
+S11	Welcome Back Haji Hoop	New idea	
+An older Instagram post shows Eidi baskets at Rs 1,500. Do not use that price unless the owner confirms it.
+Do not list these as products
+The Instagram page also shows hoops with football club badges, Sonic, Minecraft, Harry Potter and BTS designs. These names and artworks belong to other companies, and selling them publicly can lead to takedowns of the shop or its Instagram page. Keep them off the website, including the gallery and adverts.
+What the customer fills in
+Field	Shown on	Rules
+Size	Hoops	Small 6 inch, medium 8 inch, large 10 inch. Changes the price
+Name or names	All personalised items	Required. 30 characters per line; accepts English, Urdu and Arabic
+Date	Couple and baby hoops	Date picker, optional
+Birth details	H04	Time, weight in kg, length in cm; optional
+Fabric colour	Hoops and totes	Colour circles with names
+Thread colours	Hoops	Pastel, Bright, Deep red & green, Blue & white, or “As in photo”
+Hoop border	Hoops	Pearl, crochet-style lace or plain wood
+Ribbon bow	Hoops	Yes or no, with colour
+Photo upload	H14	Required. JPG or PNG, up to 10 MB; warn if under 1,000 px wide
+Size and measurements	C01	XS to XL, or “Custom” with bust, waist, hip, shoulder, sleeve and length in inches
+Notes	All	Optional, 300 characters. Label: “Anything else we should know?”
+Spelling check	All personalised items	Required tick box: “I have checked the spelling and dates.”
+7. Custom orders, cart and bill
+7.1 Custom Order page
+Heading: Tell us what you are imagining
+Introduction: Fill in what you know and leave the rest. We will reply with a price and a date within 2 working days. You pay nothing until you agree.
+Field	Type	Required
+What would you like?	Hoop, Tote bag, Clothing, Gift box, Something else	Yes
+What is it for?	Wedding, New baby, Birthday, Eid, Mother’s Day, New home, Other	No
+Describe your idea	Long text	Yes
+Names, dates or words to stitch	Text; accepts Urdu and Arabic	No
+Add pictures	Up to 5 images, 10 MB each	No
+Size and colours	Text	No
+How many?	Number, starting at 1	Yes
+When do you need it?	Date picker	Yes
+Budget (Rs)	Text	No
+Your name	Text	Yes
+WhatsApp number	Pakistani mobile number, 03XX XXXXXXX	Yes
+Email	Email	No
+City	Text	Yes
+Note beside the picture upload: Please share ideas for inspiration. We cannot copy another artist’s design or stitch company logos and cartoon characters.
+Button: Send my idea
+After sending: Thank you, [FIRST NAME]. Your idea is with us. We will message you on WhatsApp within 2 working days with a price and a date. Your request number is [REQUEST NUMBER].
+The request is saved in the shop admin and emailed to the owner. The owner sets a price there, which creates a bill to send to the customer on WhatsApp.
+[widget]
+Personalised shop products follow the same flow from the 50% payment onwards, because their price is already shown.
+7.2 Cart
+Part	Text
+Heading	Your cart
+Personalisation summary	Show every choice under the item: name, date, size, colours. Include an “Edit” link
+Gift option	This is a gift. Add a note (up to 200 characters)
+Discount code	Have a code? · Apply
+Wrong code	That code is not valid or has expired.
+Free delivery progress	Add Rs [AMOUNT] more for free delivery.
+Button	Get my bill
+Empty cart	Your cart is empty. Let’s find something lovely to put in it.
+Empty cart button	Start shopping
+7.3 Bill and WhatsApp
+The site takes no payment. The cart creates a bill, then opens WhatsApp so the customer and owner can confirm the order there.
+1.  The customer reviews the cart and taps “Get my bill”.
+2.  A short form asks for full name, mobile number, address, city, and optional email and delivery notes. No account is needed.
+3.  The site saves the order, gives it a bill number and shows the bill.
+4.  The customer taps “Send order on WhatsApp”. WhatsApp opens a chat with the shop, with the order message already typed.
+5.  The customer presses send. The owner confirms the order and the date, and the customer pays to one of the two accounts on the bill.
+What the bill shows: logo, bill number, date, customer name, number and address; each item with its size, names, date and colours; quantity and price; subtotal, discount, delivery and total; advance due and balance due; and the note “Unpaid until confirmed by Hoops & Joy”.
+Part	Text
+Form heading	Where should we send it?
+Form button	Create my bill
+Bill heading	Your bill is ready, [FIRST NAME]
+Bill text	Send it to us on WhatsApp to confirm your order. We will reply with your finish date. Pay to either account below once we confirm.
+Main button	Send order on WhatsApp
+Second button	Download bill (PDF)
+Third link	Change my order
+Personalised item note	Your order has a personalised piece, so we ask for a 50% advance of Rs [AMOUNT] before we start.
+Ready-made item note	Please pay the full amount once we confirm your order.
+Price note	These prices are held for 7 days.
+Agreement tick box	I agree to the Terms and the Returns policy.
+If WhatsApp does not open	WhatsApp did not open? Message us on [WHATSAPP NUMBER] with bill number [BILL NUMBER].
+Copy button	Copy order message
+WhatsApp message, filled in by the site
+Assalam o Alaikum! I would like to confirm my order.
+Bill no: [BILL NUMBER]
+Name: [CUSTOMER NAME]
+City: [CITY OF DELIVERY]
+[QUANTITY] x [PRODUCT], [SIZE], [NAMES TO STITCH], Rs [PRICE]
+Delivery: Rs [DELIVERY FEE]
+Total: Rs [TOTAL]
+Advance: Rs [ADVANCE]
+View bill: [BILL LINK]
+Rules for the developer
+• Save the order and email the owner when the bill is created, before WhatsApp opens. Some customers will not press send, and the owner can then follow up.
+• A WhatsApp link can carry typed text but cannot attach a file. Send the bill as a private link inside the message.
+• Make each bill link long and impossible to guess, hide it from search engines, and never show uploaded photos on it.
+• If an order has more than 5 items, list the first 5 in the message and add “and [NUMBER] more, see bill”.
+• On phones, open the WhatsApp app. On computers, open WhatsApp Web.
+• Calculate totals on the server, so a customer cannot change a price.
+• If the owner changes an order, the same link shows the updated bill.
+• The owner can change the WhatsApp number, advance percentage and delivery fee without a developer.
+7.4 Taking payment
+Customers pay by one of two methods. Show both on the bill, with a Copy button beside each number, and nowhere else on the site.
+Method	Account number	Account name
+Easypaisa	03215225529	Rida Nasir
+Meezan Bank	01120111858062	Rida Nasir
+Text above the accounts: Pay once we confirm. Pay Rs [AMOUNT DUE] to either account, then send us the receipt on WhatsApp with your bill number.
+The owner checks that the money has arrived in her account, not just the screenshot, then marks the bill “Advance paid” or “Paid” in the shop admin. Only an admin with two-step login may change these account numbers, and each change sends the owner an email.
+Online card payment is not part of this build. Keep room to add it later; these two companies are candidates:
+Provider	Local cards	Wallets	Papers for a sole proprietor
+Safepay	2.9% + Rs 30	1.5%	CNIC, NTN, bank certificate
+PayFast	2.95%	2.20%	CNIC, NTN, utility bill
+Rates are before tax and come from Startupik’s December 2026 comparison. Confirm them with each company. If the owner has no NTN (tax number), arrange it first.
+8. Policies and messages
+The policies follow the suggested answers in section 2. If an answer changes, the policy must change with it. The owner should read all four before launch, as customers will hold the shop to them.
+8.1 Delivery
+We send every order from Wah Cantt or Islamabad, and deliver across Pakistan by courier.
+Making time. Ready-made items leave within 2 working days. Personalised hoops and totes take 7 to 10 working days to make. Clothing and large custom pieces take 15 to 20. Making time starts when we have your advance and you have approved the design.
+Courier time. Delivery usually takes 2 to 5 working days after dispatch. Remote areas can take longer.
+Cost. Delivery is Rs [DELIVERY FEE], and free on orders above Rs [FREE DELIVERY AMOUNT].
+Busy seasons. Before Eid and in wedding season our order slots fill up. We post the last order date on the website.
+Missed deliveries. Please give a number you will answer. If the courier returns a parcel because nobody could be reached, we will ask you to pay delivery again.
+8.2 Returns and exchanges
+Arrived damaged or wrong? Send us photos on WhatsApp within 48 hours of delivery. We will repair it, remake it or refund you, and we pay the delivery.
+Ready-made items. You can return an unused item in its original packing within 7 days of delivery. You pay the return delivery. We refund the item price within 7 working days of receiving it.
+Personalised and custom items. These are made only for you, so we cannot take them back for a change of mind, or for a spelling or date you approved. If we made the mistake, we will put it right.
+Cancelling. You can cancel for a full refund until we start stitching. After that, we keep the advance to cover materials and work.
+Handmade differences. Small variations in colour, stitch and placement are part of handmade work and are not faults.
+8.3 Privacy
+We collect your name, phone number, address, email and order details so that we can make and deliver your order. If you upload a photo, we use it only for your order.
+We share your delivery details only with the courier. We never sell them. Orders are confirmed on WhatsApp, which has its own privacy policy. We will never ask for your card number, PIN or one-time code.
+We delete uploaded photos 60 days after delivery. We ask your permission before showing a piece that includes your photo, your child’s details or your full name.
+We send marketing emails only if you sign up, and you can unsubscribe at any time. This site uses cookies to run the cart and to count visits.
+To see, correct or delete your information, write to [EMAIL].
+8.4 Terms
+These terms apply to every order placed on hoopsnjoy.com, run by Hoops & Joy Embroidery, Wah Cantt and Islamabad, Pakistan.
+Prices are in Pakistani rupees. The total on your bill is the price you pay, and we hold it for 7 days.
+Your order is accepted when we confirm it on WhatsApp. A bill alone is not a confirmed order. If we cannot make it, we will tell you and refund you in full.
+Personalised work. You are responsible for the spelling, dates and text you send and approve. You confirm that you may use any photo you upload.
+Designs we decline. We do not stitch hateful or offensive text, company logos, or characters owned by others.
+Our designs and photos belong to Hoops & Joy. Please do not copy or reuse them without asking.
+These terms follow the laws of Pakistan.
+8.5 Order messages
+In the shop admin, each stage has a “Send on WhatsApp” button that opens the customer’s chat with the message below already typed. If the customer gave an email address, the site also emails it automatically.
+When	Email subject	Message
+Order confirmed	We have your order, [ORDER NUMBER]	Thank you, [FIRST NAME]! Your order is confirmed. Here is your bill: [BILL LINK]. We expect to finish by [DATE].
+Advance needed	One step left for order [ORDER NUMBER]	Please pay the advance of Rs [AMOUNT] so we can begin. Your making time starts once it arrives.
+Design ready	Your design is ready to check	Please look closely at the spelling and dates. Reply Approved, or tell us what to change.
+Stitching started	Your piece is on the hoop	We have started stitching. We expect to finish by [DATE].
+Finished, balance due	It is finished!	Here is a photo of your finished piece. Please pay the balance of Rs [AMOUNT] and we will send it.
+Dispatched	Your parcel is on its way	[COURIER] has your parcel, sent from [WAH CANTT OR ISLAMABAD]. Tracking number: [TRACKING NUMBER]. Expect it in 2 to 5 working days.
+3 days after delivery	How did it turn out?	We hope you love it. A short review or a photo helps a small handmade business more than you would think.
+Cancelled	Order [ORDER NUMBER] is cancelled	Your order is cancelled. Any refund due will reach you within 7 working days.
+8.6 Small messages on the site
+Situation	Text
+Item added	Added to your cart.
+Name missing	Please enter the name to stitch.
+Spelling box not ticked	Please check the spelling, then tick the box.
+Wrong phone number	Enter a Pakistani mobile number, like 0300 1234567.
+Photo too large	That photo is over 10 MB. Please choose a smaller one.
+Photo unclear	This photo may look blurry when printed. Use a larger one if you can.
+Track order, heading	Where is my order?
+Track order, text	Enter your order number and mobile number.
+Order not found	We cannot find that order. Check the number in your confirmation message.
+Newsletter joined	You are on the list. Thank you!
+Cookie notice	We use cookies to run your cart and count visits. Buttons: Accept · Essential only
+Page not found, heading	This thread has come loose
+Page not found, text	We cannot find that page. Try the shop, or search for what you need. Button: Back to the shop
+9. Technical requirements
+9.1 Platform
+Build on WordPress with WooCommerce, unless the developer makes a written case for something else. Its normal checkout can be replaced by the bill and WhatsApp step, and online payment can be added later through a plugin such as Safepay for WooCommerce.
+Shopify is simpler to run day to day, but it charges a monthly plan and is built around its own checkout, which this shop does not use.
+9.2 Must have
+• Security: https on every page, with http://hoopsnjoy.com and the www version redirecting to https://hoopsnjoy.com. Daily automatic backups kept for 30 days. Two-step login for admins.
+• Speed: main content visible within 2.5 seconds on a mid-range Android phone on 4G. Serve photos as WebP, sized for the screen, and load them as the visitor scrolls.
+• Phones: test at 360 px wide. No sideways scrolling.
+• Accessibility: readable contrast, a description on every photo, labels on every field, and full keyboard use.
+• Urdu and Arabic: correct joined letters and right-to-left order on product pages, the cart, emails, the admin screen and printed order slips.
+• Uploaded photos: stored privately, never at a public link, and deleted 60 days after delivery.
+• Spam protection on all forms.
+9.3 What the owner must be able to do alone
+• Add, edit, hide and price products, including options that change the price.
+• See each order with its names, dates, colours and uploaded photo on one screen, and print it as a work slip.
+• Move orders through these stages: Bill created, Confirmed, Advance paid, Design sent, Approved, Stitching, Balance due, Dispatched, Delivered, Cancelled.
+• Create or change a bill, including for a custom order, send it on WhatsApp and mark it paid.
+• Change the announcement bar, making times, delivery fee, advance percentage and homepage photos.
+• Pause new orders for busy weeks, showing: “We are fully booked until [DATE]. You can still browse and join the list.”
+• Create discount codes and approve reviews.
+9.4 Connections
+• Courier booking with tracking numbers. Set up two dispatch points, Wah Cantt and Islamabad, and let the owner choose one for each order. Show the chosen city on the work slip and in the dispatch message.
+• WhatsApp: the chat button, and the bill hand-over in section 7.3.
+• Instagram: show the latest 6 posts on the homepage, and link the product catalogue for Instagram Shopping if the account is eligible.
+• Google Analytics 4, Google Search Console and Meta Pixel, set up under the owner’s own accounts.
+9.5 Search engine text
+Page	Title	Description
+Home	Hoops & Joy: Hand-Embroidered Gifts in Pakistan	Personalised embroidery hoops, tote bags, clothing and gift boxes, stitched by hand and delivered across Pakistan.
+Hoops	Personalised Embroidery Hoops, Hoops & Joy	Name, wedding, baby and Islamic embroidery hoops, made to order with your names, dates and colours.
+Tote Bags	Hand-Embroidered Tote Bags, Hoops & Joy	Canvas tote bags with hand-stitched flowers, leaves and line art. Personalise yours.
+Clothing	Embroidered Kurtas Made to Order, Hoops & Joy	Kurtas and children’s outfits embroidered to order, in your size and colour.
+Gift Boxes	Personalised Gift Boxes & Eidi Baskets, Hoops & Joy	Gift boxes with a personalised embroidery hoop, for new babies, Eid, birthdays and Mother’s Day.
+Custom Order	Custom Embroidery in Pakistan, Hoops & Joy	Send your idea and get a price for a custom hand-embroidered hoop, tote, outfit or gift.
+Wedding	Nikah & Wedding Embroidery Hoops, Hoops & Joy	Couple name hoops for nikah, engagement and anniversaries, stitched with your names and date.
+About	About Hoops & Joy Embroidery	Meet the maker behind Hoops & Joy and see how each piece is sketched and stitched by hand.
+Contact	Contact Hoops & Joy Embroidery	Message us on WhatsApp, Instagram or email about orders, designs and delivery dates.
+• Product pages: title is “[Product name], Hoops & Joy”; description is the first sentence of the product description.
+• Photo descriptions: say what is stitched, for example “Cream embroidery hoop with pink roses, two names and a wedding date”.
+• Add product, price and review markup (schema.org) and submit a sitemap to Google.
+10. Delivery and handover
+The developer works in this order and gets the owner’s written approval at each step before starting the next.
+1.  Home, product and custom order pages designed for phone and desktop.
+2.  All remaining pages built on a private test address with the text from this document.
+3.  Products, prices and photos loaded.
+4.  Bills, delivery charges, emails and the WhatsApp hand-over connected and tested.
+5.  Launch on hoopsnjoy.com, then 30 days of free fixes.
+Tests before launch
+[ ] A personalised hoop can be ordered from start to finish on an Android phone and an iPhone
+[ ] An Urdu name shows correctly on the product page, in the cart, in the email and on the owner’s work slip
+[ ] The WhatsApp button opens the right chat with the full order message on Android, iPhone and a computer
+[ ] The bill asks for a 50% advance when a personalised item is in the cart, and shows both account numbers correctly
+[ ] The advance and balance add up to the full price, including delivery and any discount
+[ ] A custom order request with 5 photos reaches the owner
+[ ] Every message in section 8.5 arrives with the right details
+[ ] No square brackets, sample text or broken links remain
+[ ] The owner adds a product and processes an order without help
+The owner must receive
+[ ] Domain, hosting, website admin, analytics and email accounts in her own name, with full control
+[ ] All design files, licences and a full backup
+[ ] A recorded training session of about 1 hour, covering products, orders and bills
+[ ] A written list of yearly and monthly costs
+Ask the developer to quote for
+Item	Include
+Design and build	All pages and features in this document
+Product loading	The 25 launch products
+Yearly running costs	Domain, hosting, paid plugins
+Monthly care after the free 30 days	Updates, backups, small changes
+Timeline	A date for each of the 5 steps
+Payment terms	Amounts tied to the 5 steps, with the last part paid after launch

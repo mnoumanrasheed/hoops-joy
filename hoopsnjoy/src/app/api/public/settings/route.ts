@@ -1,0 +1,1 @@
+import {NextResponse} from 'next/server';import {publicSettings} from '@/lib/public';export async function GET(){const s=await publicSettings();return NextResponse.json({whatsapp:s?.whatsapp||'',email:s?.email||'',deliveryFee:s?.deliveryFee??null,freeDeliveryThreshold:s?.freeDeliveryThreshold??null})}
